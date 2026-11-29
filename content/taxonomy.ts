@@ -133,5 +133,6 @@ export const categories: Category[] = [
     name: l("Posters & comics", "ਪੋਸਟਰ ਤੇ ਕਾਮਿਕਸ"), // pa: needs expert review
     short: l("Pictures that tell the story at a glance", "ਇੱਕ ਨਜ਼ਰ ਵਿੱਚ ਗੱਲ ਦੱਸਦੀਆਂ ਤਸਵੀਰਾਂ"), // pa: needs expert review
     action: "read",
+    inMenu: false, // owner asked to remove it from the Sections menu (Nov 2026)
   },
 ];

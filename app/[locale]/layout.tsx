@@ -57,7 +57,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
 
   const messages = (await getMessages()) as Messages;
   const tc = await getTranslations("common");
-  const sections = getCategories().map((c) => ({ href: `/${c.id}`, label: tx(c.name, locale) }));
+  const sections = getCategories()
+    .filter((c) => c.inMenu !== false)
+    .map((c) => ({ href: `/${c.id}`, label: tx(c.name, locale) }));
 
   return (
     <html lang={locale} className={fontVariables} data-palette={PALETTE} suppressHydrationWarning>

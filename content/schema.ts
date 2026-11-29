@@ -81,6 +81,8 @@ export const Category = z.object({
   short: LText,
   /** The main action on an item: watch, listen, play or read. */
   action: z.enum(["watch", "listen", "play", "read", "learn"]),
+  /** Set to false to leave this section out of the "Sections" menu. The section's page still works. */
+  inMenu: z.boolean().optional(),
 });
 export type Category = z.infer<typeof Category>;
 
